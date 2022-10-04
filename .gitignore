@@ -85,8 +85,10 @@ target/
 __pycache__/
 local_settings.py
 
-.env
 db.sqlite3
 application
 Pipfile
 Pipfile.lock
+*.zip
+node_modules
+.env
